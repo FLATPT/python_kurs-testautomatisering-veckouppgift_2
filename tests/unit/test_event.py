@@ -4,7 +4,7 @@ from src.event import Event
 
 
 @pytest.fixture
-def event():
+def event(): # Skapar en fixture som returnerar en instans av Event, så att den kan användas i flera testfall
     return Event()
 
 @pytest.mark.unit

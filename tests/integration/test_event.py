@@ -7,7 +7,7 @@ from src.member_service import MemberService
 from src.event import Event
 
 @pytest.fixture
-def event():
+def event(): # Skapar en fixture som returnerar en instans av Event, så att den kan användas i flera testfall
     return Event()
 
 @pytest.mark.integration
@@ -18,8 +18,9 @@ def test_register_new_member(event):
 
     event.register_new_member(name, member_service) # Registrerar en ny medlem i klubben, och skriver upp denna på arrangemanget
 
-    # Kontrollerar att båda komponenterna uppdaterades
+    # Testa Event-delen
     assert name in event.get_members()
+    # Testa MemberService-delen
     assert name in member_service.members
 
 

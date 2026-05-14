@@ -10,4 +10,31 @@ pytest tests/unit/test_simple_case_substract.py -v
 ```
 
 ----
+### Uppgift 1: Diskussion - egen övning
+Egen uppgift i filen src/invitation.py testas med integrationstester, där markers och spy används.
 
+**Kör test case i terminalen:**
+```bash
+pytest tests/integration/test_invitation.py -v
+```
+
+---
+
+### Uppgift 2: Anmälningar
+Enhetstest och integrationstest för Event och MemberService klasserna.
+
+**Kör test case i terminalen:**
+```bash
+pytest tests/integration/test_event.py -v
+pytest tests/unit/test_event.py -v
+pytest tests/unit/test_member_service.py -v
+```
+
+### Uppgift 3: Kundvagn
+Enhetstest och integrationstest för Event och MemberService klasserna.
+
+**Kör test case i terminalen:**
+```bash
+pytest -v -m integration
+pytest -v -m unit
+```
