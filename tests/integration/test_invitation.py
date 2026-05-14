@@ -1,5 +1,6 @@
 import pytest
-from src.invitation import InvitationService, ResponseService
+from src.invitation.invitation_service import InvitationService
+from src.invitation.response_service import ResponseService
 
 
 """Integrationstest: Gäst får inbjudan och bekräftar närvaro."""
@@ -27,4 +28,4 @@ def test_send_invitation_and_confirm_attendance(mocker):
 
     assert response_service.confirmations[name] is True # namnet finns i confirmations och är markerat som True
     assert confirmation is True # confirm_attendance returnerar True
-    assert spy.call_count == 1      # send_invitation kallades bara en gång
+    assert spy.call_count == 1      # send_invitation anropas endast en gång
