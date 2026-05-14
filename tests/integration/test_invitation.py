@@ -1,6 +1,6 @@
 import pytest
-from src.invitation.invitation_service import InvitationService
-from src.invitation.response_service import ResponseService
+from src.uppgift_1_invitation.invitation_service import InvitationService
+from src.uppgift_1_invitation.response_service import ResponseService
 
 
 """Integrationstest: Gäst får inbjudan och bekräftar närvaro."""

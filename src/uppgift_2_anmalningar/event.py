@@ -1,6 +1,3 @@
-from src.member_service import MemberService
-
-
 class Event:
     def __init__(self):
         self.members = []

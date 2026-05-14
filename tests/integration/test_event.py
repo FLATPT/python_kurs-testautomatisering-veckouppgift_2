@@ -1,10 +1,7 @@
-from enum import member
-
 import pytest
-from pytest_mock import mocker
 
-from src.member_service import MemberService
-from src.event import Event
+from src.uppgift_2_anmalningar.member_service import MemberService
+from src.uppgift_2_anmalningar.event import Event
 
 @pytest.fixture
 def event(): # Skapar en fixture som returnerar en instans av Event, så att den kan användas i flera testfall

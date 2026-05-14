@@ -1,4 +1,4 @@
-from src.invitation.invitation_service import InvitationService
+from src.uppgift_1_invitation.invitation_service import InvitationService
 
 
 class ResponseService:

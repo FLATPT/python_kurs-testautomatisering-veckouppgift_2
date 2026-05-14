@@ -1,6 +1,6 @@
 import pytest
 
-from src.member_service import MemberService
+from src.uppgift_2_anmalningar.member_service import MemberService
 
 @pytest.mark.unit
 def test_add_member(mocker):

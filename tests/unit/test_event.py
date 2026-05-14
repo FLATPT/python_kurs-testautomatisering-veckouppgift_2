@@ -1,6 +1,6 @@
 import pytest
 
-from src.event import Event
+from src.uppgift_2_anmalningar.event import Event
 
 
 @pytest.fixture
