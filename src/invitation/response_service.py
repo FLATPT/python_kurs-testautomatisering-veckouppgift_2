@@ -1,7 +1,5 @@
-class InvitationService:
-    def send_invitation(self, name, message):
-        print(f"Invitation sent to {name}: {message}")
-        return True
+from src.invitation.invitation_service import InvitationService
+
 
 class ResponseService:
     def __init__(self, invitation_service):
