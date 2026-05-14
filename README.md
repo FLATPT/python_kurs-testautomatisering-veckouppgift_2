@@ -31,7 +31,7 @@ pytest tests/unit/test_member_service.py -v
 ```
 
 ### Uppgift 3: Kundvagn
-Integrationstest mellan Sho.
+Integrationstest mellan ShoppingCart och Inventory klasser.
 
 **Kör test case i terminalen:**
 ```bash
@@ -40,7 +40,13 @@ pytest tests/integration/test_shopping_cart.py -v
 ```
 
 ### Uppgift 4: Spårbara transaktioner
-> **TODO:** 
+Integrationstest mellan BankAccount, Transaction och Logger klasser.
 
+
+**Kör test case i terminalen:**
+```bash
+pytest tests/integration/test_bank_transactions.py -v 
+
+```
 ### Uppgift 5: Betalningar
 > **TODO:** 
