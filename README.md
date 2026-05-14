@@ -38,3 +38,9 @@ Integrationstest mellan Sho.
 pytest tests/integration/test_shopping_cart.py -v 
 
 ```
+
+### Uppgift 4: Spårbara transaktioner
+> **TODO:** 
+
+### Uppgift 5: Betalningar
+> **TODO:** 
